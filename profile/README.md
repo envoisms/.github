@@ -2,118 +2,94 @@
 
 # EnvoiSMS.ma
 
-### Passerelle Directe SMS, WhatsApp Business API & Vérification OTP au Maroc 🇲🇦
+### Communicate differently. — SMS, OTP & WhatsApp Business API built in Morocco for Africa
 
-[![Site Web](https://img.shields.io/badge/Site%20Web-envoisms.ma-00E599?style=for-the-badge&logo=google-chrome&logoColor=060709)](https://envoisms.ma)
-[![Documentation API](https://img.shields.io/badge/Docs%20API-v1-00FFA3?style=for-the-badge&logo=readme&logoColor=060709)](https://envoisms.ma/fr/docs)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-EnvoiSMS--ma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/envoisms-ma)
-[![X (Twitter)](https://img.shields.io/badge/X-@EnvoiSMS__MA-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/EnvoiSMS_MA)
-[![Disponibilité](https://img.shields.io/badge/Disponibilit%C3%A9-99.99%25-10b981?style=for-the-badge&logo=statuspage&logoColor=white)](https://envoisms.ma)
-[![Opérateurs](https://img.shields.io/badge/Routage%20Direct-IAM%20%7C%20Orange%20%7C%20Inwi-059669?style=for-the-badge)](https://envoisms.ma)
+[![Website](https://img.shields.io/badge/Website-envoisms.ma-10b981?style=flat-square)](https://envoisms.ma)
+[![API Docs](https://img.shields.io/badge/API-v1-0e0f11?style=flat-square)](https://envoisms.ma/en/docs)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-envoisms--ma-0A66C2?style=flat-square)](https://www.linkedin.com/company/envoisms-ma)
+[![X](https://img.shields.io/badge/X-@EnvoiSMS__MA-000000?style=flat-square)](https://x.com/EnvoiSMS_MA)
+[![Benchmark](https://img.shields.io/badge/Barom%C3%A8tre-Open%20Data-10b981?style=flat-square)](https://envoisms.ma/fr/barometre-sms-maroc/)
 
----
-
-**[Documentation API](https://envoisms.ma/fr/docs)** • **[Console Développeur](https://envoisms.ma/dashboard)** • **[Tarifs Transparents](https://envoisms.ma/fr/tarifs)** • **[Support Technique](https://envoisms.ma/fr/contact)**
+**[API Docs (EN)](https://envoisms.ma/en/docs)** • **[Documentation (FR)](https://envoisms.ma/fr/docs)** • **[Developer Console](https://envoisms.ma/dashboard)** • **[SMS Benchmark](https://envoisms.ma/en/morocco-sms-benchmark/)**
 
 </div>
 
 ---
 
-## 🌟 Présentation
+## Overview
 
-**EnvoiSMS.ma** est la plateforme marocaine de référence pour l'envoi de messages programmatiques haute performance. Conçue pour les développeurs, fintechs, plateformes e-commerce et entreprises exigeantes, notre API REST unifiée gère l'acheminement direct sur tous les réseaux télécoms marocains et internationaux.
+**EnvoiSMS.ma** is Morocco’s reference communications platform, built in Casablanca for businesses, telecom partners, and developers operating across Morocco and Africa.
 
-- **Acheminement Télécom Direct** : Connexions directes avec **Maroc Telecom (IAM)**, **Orange Maroc** et **Inwi**.
-- **Accusés de Réception Réels (DLR)** : Suivi en direct du statut d'acheminement sur le combiné de l'utilisateur final.
-- **Vérification OTP Haute Vitesse** : Délivrance des codes 2FA sous 1 à 2 secondes.
-- **WhatsApp Business API (WABA)** : Envoi de messages transactionnels et marketing certifiés Meta sans coût par siège.
-- **Conformité Réglementaire** : Agrément CNDP N° D-W-872/2024 (Loi 09-08), conformité ANRT et RGPD.
-- **Model Context Protocol (MCP)** : Support officiel du standard agentique d'Anthropic pour Claude, Cursor et Copilot.
+- **Direct Local Carrier Routing (+212 & Africa)**: Direct routes across **Maroc Telecom (IAM)**, **Orange Morocco**, and **inwi** with automatic failover and real-time MNP portability resolution.
+- **Real-Time Delivery Reports (DLR) & Webhooks**: Live handset delivery tracking, HMAC-SHA256 signed webhooks, and automatic recredit on permanent delivery failures.
+- **Official WhatsApp Business API (Meta Cloud API)**: Embedded Signup v4 & Coexistence (keep your existing mobile app number while automating via API), BSUID identity resolution, and virtual +212 eSIM numbers.
+- **Automated WhatsApp → SMS Cascade**: Instant fallback to carrier SMS when a WhatsApp message is not delivered within the configured timeout.
+- **Real-Time HLR / MNP Lookup**: Live carrier and number portability detection prior to dispatch (`GET /v1/hlr/{number}`).
+- **Model Context Protocol (MCP)**: Native 15-tool MCP server (`https://api.envoisms.ma/v1/mcp`) for AI agents (Claude, Cursor, Copilot).
+- **Open Telemetry**: Monthly measured delivery rates and median confirmation times published as open data at [envoisms.ma/en/morocco-sms-benchmark](https://envoisms.ma/en/morocco-sms-benchmark/).
 
 ---
 
-## 📦 Bibliothèques & SDKs Officiels
+## Official SDKs & Integrations
 
-| Écosystème | Package | Dépôt GitHub | Commande d'installation |
+| Ecosystem | Package | Repository | Install |
 |:---|:---|:---|:---|
 | **Node.js / TypeScript** | `envoisms` | [`envoisms/envoisms-node`](https://github.com/envoisms/envoisms-node) | `npm install envoisms` |
 | **Python** | `envoisms` | [`envoisms/envoisms-python`](https://github.com/envoisms/envoisms-python) | `pip install envoisms` |
 | **PHP** | `envoisms/envoisms-php` | [`envoisms/envoisms-php`](https://github.com/envoisms/envoisms-php) | `composer require envoisms/envoisms-php` |
 | **Go** | `envoisms-go` | [`envoisms/envoisms-go`](https://github.com/envoisms/envoisms-go) | `go get github.com/envoisms/envoisms-go` |
 | **Laravel** | `envoisms/laravel-otp` | [`envoisms/laravel-otp`](https://github.com/envoisms/laravel-otp) | `composer require envoisms/laravel-otp` |
-| **WooCommerce / WP** | Plugin WordPress | [`envoisms/envoisms-woocommerce`](https://github.com/envoisms/envoisms-woocommerce) | Télécharger depuis le dépôt |
+| **WooCommerce / WP** | WordPress Plugin | [`envoisms/envoisms-woocommerce`](https://github.com/envoisms/envoisms-woocommerce) | Download from repo |
 | **Model Context Protocol** | `@envoisms/mcp-server` | [`envoisms/envoisms-mcp-server`](https://github.com/envoisms/envoisms-mcp-server) | `npx @envoisms/mcp-server` |
 
 ---
 
-## ⚡ Démarrage Rapide
+## Quickstart
 
-### 1. Envoi de SMS (cURL)
+### 1. Send SMS (cURL)
 
 ```bash
 curl -X POST https://api.envoisms.ma/v1/messages \
-  -H "Authorization: Bearer VOTRE_CLE_API" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
     "to": "+212612345678",
-    "sender": "MonEntreprise",
-    "message": "Votre commande #45892 est en cours de livraison."
+    "sender": "MyBrand",
+    "message": "Your order #45892 is out for delivery."
   }'
 ```
 
-### 2. Vérification OTP en 2 lignes (Node.js)
+### 2. OTP Verification (Node.js)
 
 ```typescript
 import { EnvoiSMS } from 'envoisms';
 
 const client = new EnvoiSMS({ apiKey: process.env.ENVOISMS_API_KEY });
 
-// Générer et expédier un OTP
 const verification = await client.verify.send({
   to: '+212612345678',
-  sender: 'MonApp'
+  sender: 'MyApp'
 });
 
-// Valider le code soumis par l'utilisateur
 const check = await client.verify.check({
   id: verification.id,
   code: '849201'
 });
 
 if (check.status === 'valid') {
-  console.log('Numéro vérifié avec succès !');
+  console.log('Phone verified.');
 }
 ```
 
-### 3. Python
-
-```python
-from envoisms import EnvoiSMS
-
-client = EnvoiSMS(api_key="VOTRE_CLE_API")
-
-response = client.messages.send(
-    to="+212612345678",
-    sender="MonApp",
-    message="Bienvenue sur notre service !"
-)
-print("Message ID:", response.id)
-```
-
----
-
-## 🤖 Support IA & Agents Autonomes
-
-EnvoiSMS intègre nativement le **Model Context Protocol (MCP)**, permettant à Claude Code, Cursor, Copilot et autres agents IA d'envoyer des SMS, de vérifier des OTPs et de consulter les soldes et statistiques sans friction.
+### 3. MCP Server for AI Agents
 
 ```json
 {
   "mcpServers": {
     "envoisms": {
-      "command": "npx",
-      "args": ["-y", "@envoisms/mcp-server"],
-      "env": {
-        "ENVOISMS_API_KEY": "VOTRE_CLE_API"
+      "url": "https://api.envoisms.ma/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_API_KEY"
       }
     }
   }
@@ -122,12 +98,12 @@ EnvoiSMS intègre nativement le **Model Context Protocol (MCP)**, permettant à 
 
 ---
 
-## 📞 Support & Communauté
+## Contact & Channels
 
-- 🌐 **Site officiel** : [https://envoisms.ma](https://envoisms.ma)
-- 📖 **Documentation interactive** : [https://envoisms.ma/fr/docs](https://envoisms.ma/fr/docs)
-- 💼 **LinkedIn** : [https://www.linkedin.com/company/envoisms-ma](https://www.linkedin.com/company/envoisms-ma)
-- 𝕏 **X (Twitter)** : [@EnvoiSMS_MA](https://x.com/EnvoiSMS_MA)
-- 💬 **WhatsApp Direct** : [+212 708-789095](https://wa.me/212708789095)
-- ✉️ **Email** : contact@envoisms.ma
-- 🏢 **Casablanca, Maroc**
+- **Website**: [https://envoisms.ma](https://envoisms.ma)
+- **API Docs**: [https://envoisms.ma/en/docs](https://envoisms.ma/en/docs)
+- **LinkedIn**: [https://www.linkedin.com/company/envoisms-ma](https://www.linkedin.com/company/envoisms-ma)
+- **X**: [@EnvoiSMS_MA](https://x.com/EnvoiSMS_MA)
+- **WhatsApp**: [+212 708-789095](https://wa.me/212708789095)
+- **Email**: contact@envoisms.ma
+- **Location**: Casablanca, Morocco
