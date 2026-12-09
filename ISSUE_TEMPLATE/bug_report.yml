@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in this SDK, plugin or server does not behave as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste an API key, a full phone number or message content. Mask them (`+2126XXXXXXXX`, `sk_live_…`).
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime
+      description: Node / Python / PHP / Go / Laravel / WordPress + WooCommerce version.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Include the HTTP status and the `error.code` from the API response if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      render: shell

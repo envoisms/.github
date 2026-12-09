@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/envoisms/.github/security/policy
+    about: Do not open a public issue for a vulnerability. Follow the security policy.
+  - name: Account, billing or delivery question
+    url: https://envoisms.ma/fr/contact
+    about: Questions about your account, a message that was not delivered, or pricing go to support, not to GitHub.
+  - name: API documentation
+    url: https://envoisms.ma/en/docs
+    about: Endpoints, error codes, webhooks and quickstarts.
