@@ -1,14 +1,16 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/envoisms/.github/main/profile/logo.png" alt="EnvoiSMS" width="96" height="96" />
+
 # EnvoiSMS.ma
 
 ### Communicate differently. — SMS, OTP & WhatsApp Business API built in Morocco for Africa
 
-[![Website](https://img.shields.io/badge/Website-envoisms.ma-10b981?style=flat-square)](https://envoisms.ma)
-[![API Docs](https://img.shields.io/badge/API-v1-0e0f11?style=flat-square)](https://envoisms.ma/en/docs)
+[![Website](https://img.shields.io/badge/Website-envoisms.ma-c6ff3a?style=flat-square&labelColor=0a0a0a&logoColor=0a0a0a)](https://envoisms.ma)
+[![API Docs](https://img.shields.io/badge/API-v1-0a0a0a?style=flat-square&labelColor=0a0a0a)](https://envoisms.ma/en/docs)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-envoisms--ma-0A66C2?style=flat-square)](https://www.linkedin.com/company/envoisms-ma)
 [![X](https://img.shields.io/badge/X-@EnvoiSMS__MA-000000?style=flat-square)](https://x.com/EnvoiSMS_MA)
-[![Benchmark](https://img.shields.io/badge/Barom%C3%A8tre-Open%20Data-10b981?style=flat-square)](https://envoisms.ma/fr/barometre-sms-maroc/)
+[![Benchmark](https://img.shields.io/badge/Barom%C3%A8tre-Open%20Data-c6ff3a?style=flat-square&labelColor=0a0a0a&logoColor=0a0a0a)](https://envoisms.ma/fr/barometre-sms-maroc/)
 
 **[API Docs (EN)](https://envoisms.ma/en/docs)** • **[Documentation (FR)](https://envoisms.ma/fr/docs)** • **[Developer Console](https://envoisms.ma/dashboard)** • **[SMS Benchmark](https://envoisms.ma/en/morocco-sms-benchmark/)**
 
@@ -25,7 +27,7 @@
 - **Official WhatsApp Business API (Meta Cloud API)**: Embedded Signup v4 & Coexistence (keep your existing mobile app number while automating via API), BSUID identity resolution, and virtual +212 eSIM numbers.
 - **Automated WhatsApp → SMS Cascade**: Instant fallback to carrier SMS when a WhatsApp message is not delivered within the configured timeout.
 - **Real-Time HLR / MNP Lookup**: Live carrier and number portability detection prior to dispatch (`GET /v1/hlr/{number}`).
-- **Model Context Protocol (MCP)**: Native 15-tool MCP server (`https://api.envoisms.ma/v1/mcp`) for AI agents (Claude, Cursor, Copilot).
+- **Model Context Protocol (MCP)**: Native 19-tool MCP server (`https://api.envoisms.ma/v1/mcp`) for AI agents (Claude, Cursor, Copilot).
 - **Open Telemetry**: Monthly measured delivery rates and median confirmation times published as open data at [envoisms.ma/en/morocco-sms-benchmark](https://envoisms.ma/en/morocco-sms-benchmark/).
 
 ---
